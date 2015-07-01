@@ -3,7 +3,7 @@ Download and install the RTRlib. Please, enable SSH support. After the installat
 
 This extension was tested under Linux x86-64. 
 
-## 2. Patch Quagga 
+## 2. Get Quagga with RPKI
 Checkout the latest version, which includes the Quagga master branch patched with the RPKI extension
 ```
 git clone git://github.com/rtrlib/quagga-rtrlib.git
